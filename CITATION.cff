@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+message: "If you use this paper or the programs, please cite them as below."
+title: "Trapped spheres in exact solutions of the semiclassical Einstein equation with a regular centre"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+    email: arhan@quantavane.com
+date-released: 2026-12-24
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/arhancanli/quantavane-semiclassical-collapse"
+preferred-citation:
+  type: article
+  title: "Trapped spheres in exact solutions of the semiclassical Einstein equation with a regular centre"
+  authors:
+    - family-names: Canli
+      given-names: Arhan
+      affiliation: Quantavane
+  year: 2026
+  url: "https://github.com/arhancanli/quantavane-semiclassical-collapse"
+references:
+  - type: article
+    title: "Semiclassical homogeneous gravitational collapse of a conformally coupled field: an initial value problem approach"
+    authors:
+      - family-names: Kontou
+        given-names: Eleni-Alexandra
+      - family-names: Meda
+        given-names: Paolo
+    year: 2026
+    url: "https://arxiv.org/abs/2612.37425"
+  - type: article
+    title: "The cosmological semiclassical Einstein equation as an infinite-dimensional dynamical system"
+    authors:
+      - family-names: Gottschalk
+        given-names: Hanno
+      - family-names: Siemssen
+        given-names: Daniel
+    year: 2021
+    url: "https://arxiv.org/abs/1809.03812"
+  - type: article
+    title: "Gravitational collapse of quantum fields and Choptuik scaling"
+    authors:
+      - family-names: Berczi
+        given-names: Benjamin
+      - family-names: Saffin
+        given-names: Paul M.
+      - family-names: Zhou
+        given-names: Shuang-Yong
+    year: 2021
+    url: "https://arxiv.org/abs/2111.11400"
+  - type: article
+    title: "A new class of semiclassical gravity solutions, gravitational quantum stealths and regular Cauchy horizons"
+    authors:
+      - family-names: Juárez-Aubry
+        given-names: Benito A.
+    year: 2026
+    url: "https://arxiv.org/abs/2412.08402"
+  - type: article
+    title: "Static symmetric solutions of the semi-classical Einstein-Klein-Gordon system"
+    authors:
+      - family-names: Sanders
+        given-names: Ko
+    year: 2022
+    url: "https://arxiv.org/abs/2007.14311"
+  - type: article
+    title: "An analytic approach to the stress energy tensor in quantum field theory"
+    authors:
+      - family-names: Strohmaier
+        given-names: Alexander
+    year: 2025
+    url: "https://arxiv.org/abs/2508.00487"
